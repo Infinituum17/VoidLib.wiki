@@ -19,7 +19,7 @@ Other features to better manipulate code will be implemented in the future.
 
 ---
 
-# Forge
+# Forge / NeoForge
 
 ## Unsafe Loader
 
